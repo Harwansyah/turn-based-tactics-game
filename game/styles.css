@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(1200px 700px at 50% 30%, #2c5a30 0%, #14290f 70%);
+  font-family: "Segoe UI", system-ui, sans-serif; color: #eaf5e6;
+}
+.papan { text-align: center; padding: 18px 12px; }
+canvas {
+  width: min(1280px, 97vw); height: auto; border: 4px solid #0d1f0e; border-radius: 12px;
+  box-shadow: 0 18px 50px rgba(0,0,0,.55); background: #17301b; cursor: pointer;
+}
+.petunjuk { margin: 12px auto 4px; font-size: 15px; font-weight: 600; }
+.petunjuk.kecil { font-weight: 400; font-size: 13.5px; color: #b9cdb4; max-width: 1100px; }
